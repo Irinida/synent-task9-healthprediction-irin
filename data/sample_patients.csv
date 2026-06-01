@@ -1,0 +1,6 @@
+age,blood_pressure,specific_gravity,albumin,sugar,glucose,blood_urea,creatinine,sodium,potassium,hemoglobin,packed_cell_volume,wbc,rbc_count,hypertension,diabetes_mellitus,anemia
+45,80,1.020,0,0,117,36,1.2,137,4.2,14.5,44,7200,4.9,0,0,0
+60,90,1.010,2,0,200,65,3.8,130,5.1,9.8,28,11500,3.1,1,1,1
+35,70,1.025,0,0,88,18,0.8,140,4.0,13.2,41,6500,4.5,0,0,0
+52,100,1.015,1,1,310,80,2.1,128,4.8,11.0,33,9800,3.6,1,1,1
+28,72,1.022,0,0,95,22,0.9,139,3.9,15.0,45,6800,5.0,0,0,0
